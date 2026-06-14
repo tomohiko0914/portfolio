@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomohiko's Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="./images/">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- header -->
+         <header>
+            <div class="header-inner">
+                <h1 class="header-logo">
+                    <a href=".">Tomohiko's Portfolio</a>
+                </h1>
+
+                <button type="button" class="drawer-btn" aria-label="メニューを開く">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="header-nav" aria-label="メインメニュー">
+                    <ul>
+                        <li class="header-nav-item" >
+                            <a href="#about">About</a>
+                        </li>
+                        <li class="header-nav-item" >
+                            <a href="#works">Works</a>
+                        </li>
+                        <li class="header-nav-item" >
+                            <a href="#skills">Skills</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+         </header>
+
+         <!-- main -->
+          <main>
+            <!-- about -->
+             <section id="about">
+                <h2 class="title">About</h2>
+                <div class="about-inner">
+                    <p class="about-img">
+                        <img src="./images/profile_me.jpeg" alt="プロフィール画像">
+                    </p>
+                    <div class="about-text">
+                        <h3>Tomohiko Toyama</h3>
+                        <p>
+                            埼玉県出身。<br>
+                            うんこbrbrbrbrbrbrbrbrbrbr<br>
+                        </p>
+                        <a class="btn" href="./about/more.html">More →</a>
+                    </div>
+                </div>
+             </section>
+
+             <!-- works -->
+              <section id="works">
+                <div>
+                    <h2 class="title">Works</h2>
+                </div>
+
+              </section>
+
+              <!-- skills -->
+               <section id="skills">
+                <h2 class="title">Skills</h2>
+                <ul class="skills-inner">
+                    <li class="skills-contents">
+                        <img src="./images/coding.png" alt="HTML5/CSS" />
+                        <div class="skills-info">
+                            <div class="skill">
+                                <h3 class="skills-name">HTML5/CSS</h3>
+                                <p class="skills-rank">#####</p>
+                            </div>
+                            <p class="skills-text">ああああああ<br>
+                                ああああああああああああああああ<br>
+                            </p>
+                        </div>
+                    </li>
+                    
+                    <li class="skills-contents">
+                        <img src="./images/javascript.png" alt="JavaScript" />
+                        <div class="skills-info">
+                            <div class="skill">
+                                <h3 class="skills-name">JavaScript</h3>
+                                <p class="skills-rank">#####</p>
+                            </div>
+                            <p class="skills-text">ああああああ<br>
+                                ああああああああああああああああ<br>
+                            </p>
+                        </div>
+                    </li>
+                    
+                    <li class="skills-contents">
+                        <img src="./images/react.png" alt="React" />
+                        <div class="skills-info">
+                            <div class="skill">
+                                <h3 class="skills-name">React</h3>
+                                <p class="skills-rank">#####</p>
+                            </div>
+                            <p class="skills-text">ああああああ<br>
+                                ああああああああああああああああ<br>
+                            </p>
+                        </div>
+                    </li>
+                    
+                    <li class="skills-contents">
+                        <img src="./images/aws.png" alt="AWS" />
+                        <div class="skills-info">
+                            <div class="skill">
+                                <h3 class="skills-name">AWS</h3>
+                                <p class="skills-rank">#####</p>
+                            </div>
+                            <p class="skills-text">ああああああ<br>
+                                ああああああああああああああああ<br>
+                            </p>
+                        </div>
+                    </li>
+                    
+                    <li class="skills-contents">
+                        <img src="./images/digital-certificate.png" alt="資格画像" />
+                        <div class="skills-info">
+                            <div class="skill">
+                                <h3 class="skills-name">資格</h3>
+                                <p class="skills-rank">#####</p>
+                            </div>
+                            <p class="skills-text">ああああああ<br>
+                                ああああああああああああああああ<br>
+                            </p>
+                        </div>
+                    </li>
+                    
+                </ul>
+               </section>
+
+               <!-- TOPへ戻る -->
+                <div class="top-btn">
+                    <a href="#"><img src="./images/home.png" alt="トップページへ戻る">TOPへ</a>
+                </div>
+          </main>
+
+          <footer>
+            <div class="copyright">&copy;2026 Toyama Tomohiko</div>
+            <div class="credit-item">
+                <a href="https://flaticon.com" title="html icons" target="_blank" rel="noopener noreferrer">
+                    HTML icons created by Freepik - Flaticon
+                </a>
+            </div>
+          </footer>
+    </div>
+
+    <!-- javascript -->
+     <script>
+        document.addEventListener("DOMContentLoaded",() => {
+            const drawerBtn = document.querySelector(".drawer-btn");
+            const headerNav = document.querySelector(".header-nav");
+            const navItems = document.querySelectorAll(".header-nav-item");
+
+            // ハンバーガーメニュー開閉
+            drawerBtn.addEventListener("click", () => {
+                drawerBtn.classList.toggle("active");
+                headerNav.classList.toggle("active");
+            });
+
+            // メニュークリック時に閉じる
+            navItems.forEach((item) => {
+                item.addEventListener("click", () => {
+                    drawerBtn.classList.remove("active");
+                    headerNav.classList.remove("active");
+                });
+            });
+        });
+     </script>
+
+</body>
+</html>

@@ -4,14 +4,18 @@
 Profileページ
 ========================= */
 
+body {
+  padding-top: 0;
+}
+
 .profile {
   padding: 80px 20px;
   background-color: #eef5ee;
 }
 
- .profile .title {
-    text-align: center;
-  }
+.profile .title {
+  text-align: center;
+}
 
 .profile-inner {
   width: 100%;

@@ -1,181 +1,266 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tomohiko's Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="./images/">
-</head>
-<body>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/jpeg" href="./images/favicon.jpg" />
+  </head>
+  <body>
     <div class="wrapper">
-        <!-- header -->
-         <header>
-            <div class="header-inner">
-                <h1 class="header-logo">
-                    <a href=".">Tomohiko's Portfolio</a>
-                </h1>
+      <!-- header -->
+      <header>
+        <div class="header-inner">
+          <h1 class="header-logo">
+            <a href="./index.html">Tomohiko's Portfolio</a>
+          </h1>
 
-                <button type="button" class="drawer-btn" aria-label="メニューを開く">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+          <button type="button" class="drawer-btn" aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
 
-                <nav class="header-nav" aria-label="メインメニュー">
-                    <ul>
-                        <li class="header-nav-item" >
-                            <a href="#about">About</a>
-                        </li>
-                        <li class="header-nav-item" >
-                            <a href="#works">Works</a>
-                        </li>
-                        <li class="header-nav-item" >
-                            <a href="#skills">Skills</a>
-                        </li>
-                    </ul>
-                </nav>
+          <nav class="header-nav" aria-label="メインメニュー">
+            <ul>
+              <li class="header-nav-item">
+                <a href="#about">About</a>
+              </li>
+              <li class="header-nav-item">
+                <a href="#works">Works</a>
+              </li>
+              <li class="header-nav-item">
+                <a href="#skills">Skills</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- main -->
+      <main>
+        <!-- about -->
+        <section id="about">
+          <h2 class="title">About</h2>
+          <div class="about-inner">
+            <p class="about-img">
+              <img src="./images/profile_me.jpeg" alt="プロフィール画像" />
+            </p>
+            <div class="about-text">
+              <h3>Tomohiko Toyama</h3>
+              <p>
+                埼玉県出身。<br />
+                山や温泉、旅行が好きで、休日は自然の中でリフレッシュしています。
+              </p>
+              <a class="btn" href="./about/more.html">More →</a>
             </div>
-         </header>
+          </div>
+        </section>
 
-         <!-- main -->
-          <main>
-            <!-- about -->
-             <section id="about">
-                <h2 class="title">About</h2>
-                <div class="about-inner">
-                    <p class="about-img">
-                        <img src="./images/profile_me.jpeg" alt="プロフィール画像">
-                    </p>
-                    <div class="about-text">
-                        <h3>Tomohiko Toyama</h3>
-                        <p>
-                            埼玉県出身。<br>
-                            テキスト<br>
-                        </p>
-                        <a class="btn" href="./about/more.html">More →</a>
-                    </div>
+        <!-- works -->
+        <section id="works">
+          <h2 class="title">Works</h2>
+
+          <div class="works-inner">
+            <div class="work-card">
+              <div class="work-image-area">
+                <img
+                  class="work-img"
+                  src="./images/works-app.png"
+                  alt="材料在庫管理アプリのスクリーンショット"
+                />
+              </div>
+
+              <div class="work-body">
+                <span class="work-label">Webアプリ</span>
+
+                <h3>材料在庫管理アプリ</h3>
+
+                <p class="work-description">
+                  材料の登録・検索・在庫数の更新ができるWebアプリです。
+                  現場で使いやすいシンプルな画面を意識して制作しました。
+                </p>
+
+                <div class="work-section">
+                  <h4>主な機能</h4>
+                  <ul class="work-features">
+                    <li>材料の登録・編集・削除</li>
+                    <li>材料名で検索</li>
+                    <li>在庫数の増減</li>
+                    <li>在庫データの保存</li>
+                  </ul>
                 </div>
-             </section>
 
-             <!-- works -->
-              <section id="works">
-                <div>
-                    <h2 class="title">Works</h2>
+                <div class="work-section">
+                  <h4>使用技術</h4>
+                  <div class="tech-list">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>SQLite</span>
+                  </div>
                 </div>
 
-              </section>
-
-              <!-- skills -->
-               <section id="skills">
-                <h2 class="title">Skills</h2>
-                <ul class="skills-inner">
-                    <li class="skills-contents">
-                        <img src="./images/coding.png" alt="HTML5/CSS" />
-                        <div class="skills-info">
-                            <div class="skill">
-                                <h3 class="skills-name">HTML5/CSS</h3>
-                                <p class="skills-rank">#####</p>
-                            </div>
-                            <p class="skills-text">ああああああ<br>
-                                ああああああああああああああああ<br>
-                            </p>
-                        </div>
-                    </li>
-                    
-                    <li class="skills-contents">
-                        <img src="./images/javascript.png" alt="JavaScript" />
-                        <div class="skills-info">
-                            <div class="skill">
-                                <h3 class="skills-name">JavaScript</h3>
-                                <p class="skills-rank">#####</p>
-                            </div>
-                            <p class="skills-text">ああああああ<br>
-                                ああああああああああああああああ<br>
-                            </p>
-                        </div>
-                    </li>
-                    
-                    <li class="skills-contents">
-                        <img src="./images/react.png" alt="React" />
-                        <div class="skills-info">
-                            <div class="skill">
-                                <h3 class="skills-name">React</h3>
-                                <p class="skills-rank">#####</p>
-                            </div>
-                            <p class="skills-text">ああああああ<br>
-                                ああああああああああああああああ<br>
-                            </p>
-                        </div>
-                    </li>
-                    
-                    <li class="skills-contents">
-                        <img src="./images/aws.png" alt="AWS" />
-                        <div class="skills-info">
-                            <div class="skill">
-                                <h3 class="skills-name">AWS</h3>
-                                <p class="skills-rank">#####</p>
-                            </div>
-                            <p class="skills-text">ああああああ<br>
-                                ああああああああああああああああ<br>
-                            </p>
-                        </div>
-                    </li>
-                    
-                    <li class="skills-contents">
-                        <img src="./images/digital-certificate.png" alt="資格画像" />
-                        <div class="skills-info">
-                            <div class="skill">
-                                <h3 class="skills-name">資格</h3>
-                                <p class="skills-rank">#####</p>
-                            </div>
-                            <p class="skills-text">ああああああ<br>
-                                ああああああああああああああああ<br>
-                            </p>
-                        </div>
-                    </li>
-                    
-                </ul>
-               </section>
-
-               <!-- TOPへ戻る -->
-                <div class="top-btn">
-                    <a href="#"><img src="./images/home.png" alt="トップページへ戻る">TOPへ</a>
+                <div class="work-links">
+                  <a
+                    class="demo-btn"
+                    href="https://material-stock-app.onrender.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Demo</a
+                  >
+                  <a
+                    class="github-btn"
+                    href="https://github.com/tomohiko0914/material-stock-app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub</a
+                  >
                 </div>
-          </main>
-
-          <footer>
-            <div class="copyright">&copy;2026 Toyama Tomohiko</div>
-            <div class="credit-item">
-                <a href="https://flaticon.com" title="html icons" target="_blank" rel="noopener noreferrer">
-                    HTML icons created by Freepik - Flaticon
-                </a>
+              </div>
             </div>
-          </footer>
+          </div>
+        </section>
+
+        <!-- skills -->
+        <section id="skills">
+          <h2 class="title">Skills</h2>
+          <ul class="skills-inner">
+            <li class="skills-contents">
+              <img src="./images/Infrastructure.png" alt="インフラ技術のアイコン" />
+              <div class="skills-info">
+                <div class="skill">
+                  <h3 class="skills-name">Infrastructure</h3>
+                  <p class="skills-rank">実務経験あり</p>
+                </div>
+                <p class="skills-text">
+                  サーバ監視・障害対応・運用保守を経験しました。
+                  システムの安定稼働を支える業務を通じて、障害対応力や運用の基礎を身につけました。
+                </p>
+              </div>
+            </li>
+
+            <li class="skills-contents">
+              <img src="./images/coding.png" alt="HTML5/CSSのアイコン" />
+              <div class="skills-info">
+                <div class="skill">
+                  <h3 class="skills-name">HTML5/CSS</h3>
+                  <p class="skills-rank">学習中（個人開発経験あり）</p>
+                </div>
+                <p class="skills-text">
+                  HTMLとCSSを用いたWebページ制作を学習しています。
+                  ポートフォリオや個人開発を通じて、画面レイアウトやデザインの実装経験を積んでいます。
+                </p>
+              </div>
+            </li>
+
+            <li class="skills-contents">
+              <img src="./images/javascript.png" alt="JavaScriptのアイコン" />
+              <div class="skills-info">
+                <div class="skill">
+                  <h3 class="skills-name">JavaScript</h3>
+                  <p class="skills-rank">学習中（個人開発経験あり）</p>
+                </div>
+                <p class="skills-text">
+                  DOM操作やイベント処理、Fetch APIを用いたAPI連携を学習しています。
+                  ポートフォリオや個人開発を通じて、レスポンシブ対応や画面レイアウトの実装経験を積んでいます。
+                </p>
+              </div>
+            </li>
+
+            <li class="skills-contents">
+              <img src="./images/react.png" alt="Reactのアイコン" />
+              <div class="skills-info">
+                <div class="skill">
+                  <h3 class="skills-name">React</h3>
+                  <p class="skills-rank">学習中</p>
+                </div>
+                <p class="skills-text">
+                  コンポーネントを用いた画面構成や、状態管理、画面遷移について学習しています。
+                  簡単なWebアプリの制作を通じて、Reactの基本的な開発手法への理解を深めています。
+                </p>
+              </div>
+            </li>
+
+            <li class="skills-contents">
+              <img src="./images/aws.png" alt="AWSのアイコン" />
+              <div class="skills-info">
+                <div class="skill">
+                  <h3 class="skills-name">AWS</h3>
+                  <p class="skills-rank">学習中</p>
+                </div>
+                <p class="skills-text">
+                  AWSの主要サービスや、クラウド環境におけるサーバ・ネットワークの基礎を学習しています。
+                  将来的には、開発とインフラの両方に対応できるエンジニアを目指しています。
+                </p>
+              </div>
+            </li>
+
+            <li class="skills-contents">
+              <img src="./images/digital-certificate.png" alt="資格証明書のアイコン" />
+              <div class="skills-info">
+                <div class="skill">
+                  <h3 class="skills-name">資格</h3>
+                </div>
+                <p class="skills-text">
+                  ・2019年9月 ITパスポート 合格<br />
+                  ・2021年6月 シスコ技術者認定 CCNA 合格<br />
+                  ・2021年9月 Linux技術者認定 LPIC-1 合格<br />
+                  ・2022年4月 AZ-900 Microsoft Azure Fundamentals 合格<br />
+                  継続的な学習を大切にし、技術力向上のため資格取得にも取り組んでいます。
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- TOPへ戻る -->
+        <div class="top-btn">
+          <a href="#about"
+            ><img src="./images/home.png" alt="トップページへ戻る" />トップページへ戻る</a
+          >
+        </div>
+      </main>
+
+      <footer>
+        <div class="copyright">&copy;2026 Toyama Tomohiko</div>
+        <div class="credit-item">
+          <a
+            href="https://flaticon.com"
+            title="html icons"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            HTML icons created by Freepik - Flaticon
+          </a>
+        </div>
+      </footer>
     </div>
 
     <!-- javascript -->
-     <script>
-        document.addEventListener("DOMContentLoaded",() => {
-            const drawerBtn = document.querySelector(".drawer-btn");
-            const headerNav = document.querySelector(".header-nav");
-            const navItems = document.querySelectorAll(".header-nav-item");
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const drawerBtn = document.querySelector(".drawer-btn");
+        const headerNav = document.querySelector(".header-nav");
+        const navItems = document.querySelectorAll(".header-nav-item");
 
-            // ハンバーガーメニュー開閉
-            drawerBtn.addEventListener("click", () => {
-                drawerBtn.classList.toggle("active");
-                headerNav.classList.toggle("active");
-            });
-
-            // メニュークリック時に閉じる
-            navItems.forEach((item) => {
-                item.addEventListener("click", () => {
-                    drawerBtn.classList.remove("active");
-                    headerNav.classList.remove("active");
-                });
-            });
+        // ハンバーガーメニュー開閉
+        drawerBtn.addEventListener("click", () => {
+          drawerBtn.classList.toggle("active");
+          headerNav.classList.toggle("active");
         });
-     </script>
 
-</body>
+        // メニュークリック時に閉じる
+        navItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            drawerBtn.classList.remove("active");
+            headerNav.classList.remove("active");
+          });
+        });
+      });
+    </script>
+  </body>
 </html>

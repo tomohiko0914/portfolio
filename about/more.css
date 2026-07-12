@@ -1,65 +1,166 @@
 @charset "utf-8";
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'M PULS Rounded 1c', 'Zen Maru Gothic',sans-serif;
-    line-height: 2;
-}
-
-.wrapper {
-    width: 1000px;
-    background-color: #eef5ee;
-    margin: auto;
-}
+/* =========================
+Profileページ
+========================= */
 
 .profile {
-    font-size: 30px;
-    font-weight: 500;
-    text-align: center;
-    padding: 16px;
-    letter-spacing: 2px;
+  padding: 80px 20px;
+  background-color: #eef5ee;
 }
 
-.title {
-    width: 550px;
-    font-weight: 500;
-    margin: auto;
-    padding-bottom: 5px;
+ .profile .title {
+    text-align: center;
+  }
+
+.profile-inner {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 50px;
+
+  background-color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgb(0 0 0 / 10%);
+}
+
+/*
+共通CSSのsectionに設定されている
+paddingをProfile内では解除
+*/
+
+.profile-block {
+  margin-bottom: 65px;
+  padding: 0;
+
+  text-align: left;
+}
+
+.profile-block:last-child {
+  margin-bottom: 0;
+}
+
+/* 性格・趣味・自己PR */
+
+.profile-heading {
+  margin-bottom: 26px;
+  padding-bottom: 13px;
+
+  color: #444;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.1rem;
+
+  border-bottom: 1px solid #c8d8ca;
+}
+
+/* 本文 */
+
+.profile-content {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.profile-content p {
+  margin-bottom: 12px;
+}
+
+.profile-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* 趣味 */
+
+.hobby-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hobby-item {
+  display: flex;
+  align-items: flex-start;
+}
+
+.hobby-icon {
+  flex-shrink: 0;
+
+  width: 42px;
+
+  font-size: 21px;
+  line-height: 2;
+}
+
+.hobby-item p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.hobby-item strong {
+  color: #3f7f5f;
+  font-weight: 600;
+}
+
+/* TOPへ戻る */
+
+.profile-top-btn {
+  padding: 35px 0 55px;
+  background-color: #eef5ee;
+}
+
+/* =========================
+スマートフォン
+========================= */
+
+@media screen and (max-width: 767px) {
+  .profile {
+    padding: 45px 18px;
+  }
+
+  .profile-inner {
+    width: 100%;
+    padding: 30px 22px;
+
+    border-radius: 14px;
+  }
+
+  .profile .title {
+    margin-bottom: 42px;
+    text-align: center;
+  }
+
+  .profile-block {
+    margin-bottom: 48px;
+  }
+
+  .profile-heading {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+
+    font-size: 19px;
+  }
+
+  .profile-content {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .profile-content p {
+    margin-bottom: 14px;
+  }
+
+  .hobby-list {
+    gap: 16px;
+  }
+
+  .hobby-icon {
+    width: 34px;
     font-size: 18px;
-    border-bottom: 0.5px solid #777;
-}
+  }
 
-.character-text,
-.pr-text,
-.hobby-item p {
-    margin: 50px auto;
-    width: 550px;
-    font-size: 16px;
-    text-align: justify;
-}
-
-.hobby-item p {
-    text-align: center;
-}
-
-footer {
-    text-align: center;
-    height: 50px;
-}
-
-footer a {
-    text-decoration: none;
-    color: #444;
-    font-size: 16px;
-}
-
-a:hover {
-    color: #666;
-    text-decoration: underline;
-    cursor: pointer;
+  .profile-top-btn {
+    padding: 28px 0 40px;
+  }
 }

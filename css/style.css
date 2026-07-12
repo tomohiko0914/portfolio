@@ -1,478 +1,808 @@
 @charset "utf-8";
 
-/* デスクトップ表示 */
+/* =========================
+共通
+========================= */
 
 * {
-    margin: 0;
-    padding: 0;
-    font-size: 100%;
-    box-sizing: border-box;
-    max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'M PULS Rounded 1c', 'Zen Maru Gothic', sans-serif;
-    min-width: 1080px;
-    padding-top: 50px;
-}
-
-.wrapper {
-    text-align: center;
+  min-width: 980px;
+  padding-top: 50px;
+  color: #222;
+  background-color: #fff;
+  font-family: "M PLUS Rounded 1c", "Zen Maru Gothic", sans-serif;
 }
 
 a {
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
 li {
-    list-style: none;
+  list-style: none;
 }
 
 img {
-    max-width: 100%;
-    height: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-/* ヘッダー */
+section {
+  padding: 80px 20px;
+}
+
+.wrapper {
+  text-align: center;
+}
+
+/* =========================
+ヘッダー
+========================= */
+
 header {
-    width: 100%;
-    height: 50px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    background-color: #8fbc8f;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 50px;
+
+  background-color: #8fbc8f;
 }
 
 .header-inner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 10px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 50px;
+  margin: 0 40px;
 }
 
 .header-logo a {
-    color: #fff;
-    font-size: 15px;
-    font-weight: 500;
-    letter-spacing: 0.2em;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
 }
 
-.drawer-btn {
-    display: none;
+.header-nav ul {
+  display: flex;
+  align-items: center;
 }
 
 .header-nav-item {
-    margin-left: 30px;
-    display: inline-block;
-    letter-spacing: 0.2em;
+  margin-left: 30px;
+  letter-spacing: 0.2em;
 }
 
 .header-nav-item a {
-    color: #fff;
-    font-size: 15px;
+  color: #fff;
+  font-size: 15px;
 }
 
 .header-nav-item a:hover {
-    color: #777;
-    border-bottom: 1px solid #777;
-    transition: 0.3s;
+  color: #666;
+  border-bottom: 1px solid #666;
 }
 
+.drawer-btn {
+  display: none;
+}
+
+/* =========================
+共通タイトル
+========================= */
 
 .title {
-    font-size: 30px;
-    padding: 100px 0;
-    color: #444;
-    letter-spacing: 0.4rem;
-    margin-top: 100px;
+  position: relative;
+
+  margin-bottom: 50px;
+
+  color: #6aa36f;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: 0.4rem;
 }
-/* メイン */
-/* About */
+
+.title::before,
+.title::after {
+  display: inline-block;
+
+  width: 140px;
+  height: 1px;
+  margin: 0 30px;
+
+  content: "";
+  vertical-align: middle;
+
+  background-color: #8fbc8f;
+}
+
+/* =========================
+About
+========================= */
 
 .about-inner {
-    display: flex;
-    justify-content: center;
-    padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px;
+
+  background-color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgb(0 0 0 / 10%);
 }
 
 .about-img {
-    padding-right: 50px;
+  padding-right: 50px;
 }
 
 .about-img img {
-    border-radius: 50%;
-    width: 200px;
-    height: 200px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
 }
 
 .about-text {
-    color: #444;
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  color: #444;
+  text-align: left;
 }
 
 .about-text h3 {
-    font-size: 22px;
-    text-align: left;
-    letter-spacing: 0.1rem;
-    font-weight: 500;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0.1rem;
 }
 
 .about-text p {
-    padding-top: 30px;
-    text-align: left;
-    line-height: 2;
-    width: 350px;
+  width: 350px;
+  padding-top: 30px;
+
+  line-height: 2;
 }
 
 .btn {
-    padding: 10px 20px;
-    color: #fff;
-    border-radius: 0.8rem;
-    width: 120px;
-    border: 1px solid #688777;
-    color: #688777;
+  display: inline-block;
+
+  width: 120px;
+  margin-top: 30px;
+  padding: 10px 20px;
+
+  color: #688777;
+  text-align: center;
+
+  border: 1px solid #688777;
+  border-radius: 0.8rem;
 }
 
 .btn:hover {
-    background-color: #688777;
-    color: #fff;
+  color: #fff;
+  background-color: #688777;
 }
 
-/* works */
+/* =========================
+Works
+========================= */
+
+#works {
+  background-color: #fff;
+}
+
 .works-inner {
-    width: 1000px;
-    display: flex;
-    justify-content: space-around;
-    margin: auto;
+  display: flex;
+  justify-content: center;
+
+  max-width: 1180px;
+  margin: 0 auto;
 }
 
-.works-item img {
-    width: 350px;
-    height: 350px;
-    border-radius: 10px;
+.work-card {
+  display: flex;
+  gap: 45px;
+
+  width: 100%;
+  padding: 28px;
+
+  text-align: left;
+
+  background-color: #fff;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 12%);
 }
 
-.works-text {
-    color: #444;
-    width: 170px;
-    margin: auto;
+.work-image-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: #f8fbf8;
+  border-radius: 16px;
 }
 
-.works-name {
-    font-weight: 500;
-    font-size: 18px;
-    text-decoration: underline;
+.work-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+
+  border-radius: 10px;
+  box-shadow: 0 5px 14px rgb(0 0 0 / 16%);
 }
 
-.works-item {
-    height: 350px;
+.work-body {
+  width: 48%;
+  padding: 20px 10px;
 }
 
-/* skills */
+.work-label {
+  display: inline-block;
+
+  margin-bottom: 22px;
+  padding: 6px 18px;
+
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+
+  background-color: #6aa36f;
+  border-radius: 999px;
+}
+
+.work-body h3 {
+  margin-bottom: 22px;
+  font-size: 34px;
+}
+
+.work-body p {
+  margin-bottom: 18px;
+  line-height: 1.8;
+}
+
+.work-description {
+  margin-bottom: 28px;
+  line-height: 1.9;
+}
+
+.work-section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+}
+
+.work-section h4 {
+  margin-bottom: 14px;
+  font-size: 20px;
+}
+
+.work-features {
+  margin: 18px 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.work-features li {
+  margin-bottom: 8px;
+}
+
+.work-features li::before {
+  margin-right: 10px;
+  color: #6aa36f;
+  content: "●";
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-list span {
+  padding: 7px 15px;
+
+  color: #3f7f5f;
+  font-weight: bold;
+
+  background-color: #eef5ee;
+  border-radius: 999px;
+}
+
+.work-links {
+  display: flex;
+  gap: 20px;
+
+  margin-top: 30px;
+}
+
+.work-links a {
+  flex: 1;
+
+  padding: 14px;
+
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+
+  border-radius: 8px;
+}
+
+.demo-btn {
+  background-color: #6aa36f;
+}
+
+.github-btn {
+  background-color: #222;
+}
+
+.work-links a:hover {
+  opacity: 0.8;
+}
+
+/* =========================
+Skills
+========================= */
 
 .skills-inner {
-    display: flex;
-    flex-wrap: wrap;
-    text-align: justify;
-    margin: 0 auto;
-    width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+
+  max-width: 1180px;
+  margin: 0 auto;
 }
 
 .skills-contents {
-    display: flex;
-    width: 50%;
-    padding: 10px 50px;
-    justify-content: center;
+  display: flex;
+  align-items: flex-start;
+
+  width: calc(50% - 14px);
+  min-height: 260px;
+  padding: 35px;
+
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 8%);
 }
 
 .skills-contents img {
-    width: 60px;
-    height: 60px;
-    margin-right: 20px;
-    display: block;
+  flex-shrink: 0;
+
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+
+  object-fit: contain;
 }
 
 .skills-info {
-    font-size: 18px;
-    width: 470px;
-    height: 180px;
-    margin: 10px 0;
+  flex: 1;
+  min-width: 0;
 }
 
 .skill {
-    display: flex;
-}
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
 
-.skills-name,
-.skills-rank {
-    font-size: 18px;
-    font-weight: 500;
+  margin-bottom: 14px;
 }
 
 .skills-name {
-    padding-right: 15px;
+  color: #333;
+  font-size: 22px;
+  font-weight: 700;
 }
 
-.skill-text {
-    width: 400px;
-    font-size:  15px;
-    padding: 10px 0;
-    color: #444;
+.skills-rank {
+  padding: 4px 12px;
+
+  color: #6aa36f;
+  font-size: 13px;
+
+  background-color: #eef7ef;
+  border-radius: 999px;
 }
 
-/* TOPへ戻る */
+.skills-text {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: left;
+}
+
+/* =========================
+TOPへ戻る
+========================= */
+
 .top-btn {
-    margin: auto;
-    text-align: center;
+  padding: 30px 0;
+  text-align: center;
 }
 
 .top-btn a {
-    color: #333;
+  color: #333;
 }
 
 .top-btn a:hover {
-    text-decoration: underline;
-    color: #666;
+  color: #666;
+  text-decoration: underline;
 }
 
 .top-btn img {
-    width: 16px;
+  display: inline-block;
+
+  width: 16px;
+  margin-right: 5px;
+
+  vertical-align: middle;
 }
 
-/* フッター */
+/* =========================
+フッター
+========================= */
+
 footer {
-    padding: 15px;
-    background-color: lightgray;
+  padding: 15px;
+  background-color: lightgray;
 }
 
 .copyright {
-    text-align: center;
-    font-size: 12px;
-    color: #555;
+  color: #555;
+  font-size: 12px;
+  text-align: center;
+}
+
+.credit-item {
+  margin-top: 5px;
 }
 
 footer .credit-item a {
-    color: #202060;
-    font-size: 12px;
+  color: #202060;
+  font-size: 12px;
 }
 
 .credit-item a:hover {
-    color: #666;
-    text-decoration: underline;
+  color: #666;
+  text-decoration: underline;
 }
 
-/* スマホ用 */
+/* =========================
+スマートフォン
+========================= */
+
 @media screen and (max-width: 767px) {
-    body {
-        padding: 0;
-        min-width: initial;
-    }
-    
-    .title {
-        margin: 0; 
-        font-size: 20px;
-        padding-bottom: 40px;
-    }
+  body {
+    min-width: 0;
+    padding-top: 50px;
+    width: 100%;
+  }
 
-    /* .header-logo  {
-        width: 160px;
-    } */
+  section {
+    padding: 60px 18px;
+  }
 
-    .header-logo a {
-        font-size: 13px;
-    }
+  /* ヘッダー */
 
-    /* ハンバーガー　ボタン */
-    .drawer-btn {
-        display: block;
-        width: 50px;
-        height: 50px;
-        position: fixed;
-        z-index: 10;
-        background-color: #8fbc8f;
-        top: 0;
-        right: 0;
-        border: none;
-    }
+  .header-inner {
+    margin: 0;
+    padding-left: 16px;
+  }
 
-    .drawer-btn span {
-        width: 30px;
-        height: 2px;
-        background-color: #555;
-        position: absolute;
-        top: 20px;
-        left: 10px;
-        transition: 0.5s;
-    }
+  .header-logo a {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+  }
 
-    .drawer-btn span:nth-of-type(1) {
-        top: 10px;
-    }
-    .drawer-btn span:nth-of-type(2) {
-        top: 20px;
-    }
-    .drawer-btn span:nth-of-type(3) {
-        top: 30px;
-    }
+  .drawer-btn {
+    position: fixed;
+    z-index: 110;
+    top: 0;
+    right: 0;
 
-    /*  ボタン　active */
+    display: block;
 
-    .drawer-btn.active span:nth-of-type(1) {
-        transform: translateY(10px) rotate(45deg);
-    }
-    .drawer-btn.active span:nth-of-type(2) {
-       opacity: 0;
-    }
-    .drawer-btn.active span:nth-of-type(3) {
-        transform: translateY(-10px) rotate(-45deg);
-    }
+    width: 50px;
+    height: 50px;
 
-    /* navメニュー */
-    .header-nav {
-        background-color: #eee;
-        position: fixed;
-        top: 0;
-        bottom: 0;
-        right: 0;
-        left: 0;
-        z-index: 9;
-        opacity: 0;
-        pointer-events: none;
-    }
+    cursor: pointer;
 
-    .header-nav ul {
-        display: flex;
-        flex-direction: column;
-        margin: 100px;
-    }
+    background-color: #8fbc8f;
+    border: 0;
+  }
 
-    .header-nav-item {
-        margin: 20px auto;
-    }
+  .drawer-btn span {
+    position: absolute;
+    left: 10px;
 
-    .header-nav-item a {
-        color: #555;
-        font-size: 1.3rem;
-    }
+    width: 30px;
+    height: 2px;
 
-    /* active */
-    .header-nav.active {
-        opacity: 1;
-        pointer-events: auto;
-    }
+    background-color: #555;
+    transition: 0.3s;
+  }
 
-    /* メイン */
-        /* About */
-    .about-inner {
-        display: block;
-        padding: 0;
-    }    
+  .drawer-btn span:nth-of-type(1) {
+    top: 11px;
+  }
 
-    .about-img {
-        padding: 0;
-    }
+  .drawer-btn span:nth-of-type(2) {
+    top: 24px;
+  }
 
-    .about-img img {
-        width: 120px;
-        height: 120px;
-    }
+  .drawer-btn span:nth-of-type(3) {
+    top: 37px;
+  }
 
-    .about-text {
-        width: 300px;
-        margin: auto;
-    }
+  .drawer-btn.active span:nth-of-type(1) {
+    transform: translateY(13px) rotate(45deg);
+  }
 
-    .about-text h3 {
-        font-size: 16px;
-        text-align: center;
-        padding-top: 20px;
-        font-weight: 500;
-    }
+  .drawer-btn.active span:nth-of-type(2) {
+    opacity: 0;
+  }
 
-    .about-text p {
-        font-size: 14px;
-        padding: 15px 45px 0;
-    }    
+  .drawer-btn.active span:nth-of-type(3) {
+    transform: translateY(-13px) rotate(-45deg);
+  }
 
-    .btn {
-        margin: auto;
-        width: 100px;
-        font-size: 15px;
-        padding: 8px;
-    }
+  .header-nav {
+    position: fixed;
+    z-index: 100;
+    inset: 0;
 
-    /* works */
-    .works-inner {
-        display: flex;
-        flex-direction: column;
-        width: 250px;
-        height: 700px;
-    }
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
 
-    .works-item {
-        height: 250px;
-    }
+    padding-top: 85px;
 
-    .works-item img {
-        width: 250px;
-        height: 250px;
-    }
+    visibility: hidden;
+    opacity: 0;
+    background-color: #eee;
 
-    .works-text {
-        font-size: 14px;
-        width: 145px;
-    }
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
 
-    .works-name {
-        font-size: 15px;
-    }
+  .header-nav.active {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
 
-    /* Skills */
-    .skills-contents {
-        width: 100%;
-        padding: 0 20px;
-    }
+  .header-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 
-    .skills-contents img {
-        width: 50px;
-        height: 50px;
-        margin-top: 10px;
-    }
+    width: 100%;
+  }
 
-    .skills-info {
-        width: 250px;
-        height: 280px;
-        margin: 0;
-    }
+  .header-nav-item {
+    margin: 0;
+  }
 
-    .skill {
-        display: block;
-    }
+  .header-nav-item a {
+    display: block;
 
-    .skills-name,.skills-rank {
-        font-size: 16px;
-        padding: 0;
-    }
+    padding: 18px;
 
-    .skills-text {
-        font-size: 14px;
-        text-align: justify;
-    }
+    color: #555;
+    font-size: 20px;
+  }
 
-    /* TOPへ */
-    .top-btn a {
-        font-size: 14px;
-    }
+  /* タイトル */
 
-    footer .credit-item a {
-    color: #202060;
-    font-size: 10px;
+  .title {
+    margin-bottom: 40px;
+
+    font-size: 24px;
+    letter-spacing: 0.2rem;
+  }
+
+  .title::before,
+  .title::after {
+    width: 42px;
+    margin: 0 12px;
+  }
+
+  /* About */
+
+  .about-inner {
+    display: block;
+
+    width: 100%;
+    padding: 35px 20px;
+
+    border-radius: 14px;
+  }
+
+  .about-img {
+    padding-right: 0;
+  }
+
+  .about-img img {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto;
+  }
+
+  .about-text {
+    width: 100%;
+    text-align: center;
+  }
+
+  .about-text h3 {
+    padding-top: 22px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .about-text p {
+    width: 100%;
+    padding-top: 18px;
+
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: center;
+  }
+
+  .btn {
+    display: block;
+
+    width: 110px;
+    margin: 25px auto 0;
+  }
+
+  /* Works */
+
+  .work-card {
+    display: block;
+
+    padding: 16px;
+    width: 100%;
+    border-radius: 16px;
+  }
+
+  .work-image-area {
+    padding: 10px;
+  }
+
+  .work-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .work-body {
+    width: 100%;
+    padding: 24px 4px 5px;
+  }
+
+  .work-label {
+    margin-bottom: 15px;
+    padding: 5px 14px;
+    font-size: 12px;
+  }
+
+  .work-body h3 {
+    margin-bottom: 16px;
+    font-size: 23px;
+  }
+
+  .work-body p,
+  .work-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .work-section h4 {
+    font-size: 17px;
+  }
+
+  .work-features {
+    padding-left: 0;
+    font-size: 14px;
+  }
+
+  .tech-list {
+    gap: 8px;
+  }
+
+  .tech-list span {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+
+  .work-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .work-links a {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  /* Skills */
+
+  .skills-inner {
+    display: block;
+  }
+
+  .skills-contents {
+    width: 100%;
+    min-height: 0;
+    margin-bottom: 24px;
+    padding: 25px 20px;
+  }
+
+  .skills-contents:last-child {
+    margin-bottom: 0;
+  }
+
+  .skills-contents img {
+    width: 48px;
+    height: 48px;
+    margin-right: 15px;
+  }
+
+  .skill {
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+
+  .skills-name {
+    font-size: 18px;
+  }
+
+  .skills-rank {
+    padding: 3px 8px;
+    font-size: 11px;
+  }
+
+  .skills-text {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  /* フッター */
+
+  .top-btn {
+    padding: 25px 0;
+  }
+
+  .top-btn a {
+    font-size: 13px;
+  }
+
+  footer {
+    padding: 18px 12px;
+  }
+
+  .copyright {
+    font-size: 11px;
+  }
+
+  footer .credit-item a {
+    font-size: 9px;
+  }
 }
-
-.credit-item a:hover {
-    color: #666;
-    text-decoration: underline;
-}
-}
-

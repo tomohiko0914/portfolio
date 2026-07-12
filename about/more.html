@@ -1,45 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プロフィール</title>
-    <link rel="stylesheet" href="./more.css">
-</head>
-<body>
-    <div class="wrapper">
-        <h1 class="profile">Profile</h1>
+  <head>
+    <meta charset="UTF-8" />
 
-        <main>
-            <section>
-                <h2 class="title">性格</h2>
-                <div class="character-text">
-                    ああああああああああああああああああああああああああああああああああああああああああああああああああ<br>
-                    いいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいい<br>
-                    うううううううううううううううううううううううううううううううううううううううううううううううう<br>
-                </div>
-            </section>
+    <!-- スマホ表示に必須 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-            <section>
-                <h2 class="title">趣味</h2>
-                <div class="hobby-item">
-                    <p>趣味あああああああああああああああああああ</p>
-                </div>
-            </section>
+    <title>Profile | Tomohiko's Portfolio</title>
 
-            <section>
-                <h2 class="title">自己PR</h2>
-                <div class="pr-text">
-                    おおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおおお<br>
-                    かあああああああああああああああああああああああああああああああああああ<br>
-                    きいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいい<br>
-                </div>
-            </section>
-        </main>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="./more.css" />
+    <link rel="icon" type="image/jpeg" href="../images/favicon.jpg" />
+  </head>
 
-        <footer>
-            <a class="top" href="../index.html">HOMEへ戻る</a>
-        </footer>
-    </div>
-</body>
+  <body>
+    <main>
+      <section class="profile">
+        <h1 class="title">Profile</h1>
+
+        <div class="profile-inner">
+          <!-- 性格 -->
+          <section class="profile-block">
+            <h2 class="profile-heading">性格</h2>
+
+            <div class="profile-content">
+              <p>
+                新しいことを知ることや、まだ行ったことのない場所を訪れることが好きです。<br>
+                駅巡りを兼ねた旅行では、地図を見ながら「次はここへ行ってみよう」と計画を立てる時間にワクワクします。<br>
+                情報を集めて自分なりに考えながら行動することが好きで、この好奇心は仕事でも新しい技術を学んだり、課題を解決する方法を考えたりする原動力になっています。
+              </p>
+            </div>
+          </section>
+
+          <!-- 趣味 -->
+          <section class="profile-block">
+            <h2 class="profile-heading">趣味</h2>
+
+            <div class="profile-content hobby-list">
+              <div class="hobby-item">
+                <span class="hobby-icon">🥾</span>
+
+                <p>
+                  <strong>登山：</strong>
+                  自然の中で景色を楽しみ、登頂したときの達成感を味わうことが好きです。
+                </p>
+              </div>
+
+              <div class="hobby-item">
+                <span class="hobby-icon">♨️</span>
+
+                <p>
+                  <strong>温泉：</strong>
+                  旅行先で温泉巡りを楽しみ、心身ともにリフレッシュしています。
+                </p>
+              </div>
+
+              <div class="hobby-item">
+                <span class="hobby-icon">✈️</span>
+
+                <p>
+                  <strong>旅行：</strong>
+                  新しい土地や景色、文化に触れることを楽しんでいます。
+                </p>
+              </div>
+
+              <div class="hobby-item">
+                <span class="hobby-icon">🎾</span>
+
+                <p>
+                  <strong>テニス：</strong>
+                  学生時代はテニス部で、現在もプロツアーの試合を観戦して楽しんでいます。
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 自己PR -->
+          <section class="profile-block">
+            <h2 class="profile-heading">自己PR</h2>
+
+            <div class="profile-content">
+              <p>
+                インフラエンジニアとしてサーバ監視や障害対応、運用保守に携わり、システムの安定稼働を支える業務を経験しました。<br />
+                その後は製造現場でチームリーダーとして進捗管理や作業の標準化に取り組み、周囲と協力しながら業務改善や効率化を進めてきました。<br />
+                現在はWeb開発を学習し、個人開発を通じてフロントエンドからバックエンドまで幅広い技術を身につけています。<br />
+                これまで培ってきた運用経験や改善力を生かし、利用者にとって分かりやすく、使いやすいサービスを提供できるエンジニアを目指しています。
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <div class="top-btn profile-top-btn">
+        <a href="../index.html#about">
+          <img src="../images/home.png" alt="" />
+          トップページへ戻る
+        </a>
+      </div>
+    </main>
+  </body>
 </html>
